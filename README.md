@@ -56,4 +56,6 @@ streamlit run app.py
 - Classification report  
 - Download sample test CSV
 
+Project created for ML Assignment 2.
+
 
